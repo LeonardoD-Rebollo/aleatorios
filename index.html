@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Cadenas de texto aleatorias</h1>
+    <div class="characters-label">
+        <label id="toggleLabel">Desea añadir caracteres
+            especiales y expandir las posibilidades?</label><button id="toggleButton" class="toggle-button">Sí</button>
+    </div>
+    <section class="input-section">
+        <div class="input-container">
+            <div>
+                <label for="lengthInput">Longitud de la cadena:</label>
+                <input type="number" id="lengthInput" placeholder="Longitud de la cadena">
+            </div>
+            <div>
+                <label for="quantityInput">Cantidad de cadenas:</label>
+                <input type="number" id="quantityInput" placeholder="Cantidad de cadenas">
+            </div>
+            <div class="button-container">
+                <button id="generateButton">Generar cadena</button>
+                <button id="resetButton" class="reset-button" hidden>Reiniciar</button>
+            </div>
+
+
+        </div>
+
+        <label for="outputLabel" id="outputLabel" class="output-label" hidden></label>
+
+
+    </section>
+    <section class="output-section">
+        <div class="output-container">
+            <h2>Cadenas generadas:</h2>
+            <table id="outputTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Cadena</th>
+                    </tr>
+                </thead>
+                <tbody id="outputBody">
+                </tbody>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
